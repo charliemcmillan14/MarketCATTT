@@ -1,0 +1,33 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>MarketCat</title>
+<link rel="stylesheet" href="/app.css"/>
+</head>
+<body>
+
+<div id="auth">
+  <h2>MarketCat Login</h2>
+  <input id="email" placeholder="email"/>
+  <input id="password" type="password" placeholder="password"/>
+  <button id="signin">Sign In</button>
+</div>
+
+<div id="app" style="display:none">
+  <h1>MarketCat Dashboard</h1>
+  <div id="quote"></div>
+</div>
+
+<script>
+window.__ENV__ = {
+  SUPABASE_URL: "PASTE_SUPABASE_URL",
+  SUPABASE_ANON_KEY: "PASTE_SUPABASE_KEY"
+};
+</script>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>
